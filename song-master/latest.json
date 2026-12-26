@@ -1,0 +1,15 @@
+{
+  "file_name": "song_master_2026-12-24.sqlite",
+  "schema_version": "33",
+  "generated_at": "2026-12-24T22:30:44.131245Z",
+  "sha256": "2c3d0bf1bda6bdfe367d0f31bd8f224ed756ca9d4b526a6f0c8e3233872005de",
+  "byte_size": 6967296,
+  "source_hashes": {
+    "titletbl.js": "e9d64ba2fbe4ded3612809d2bf480fee6567630e8cf022f505e374efbb0345d2",
+    "datatbl.js": "067a9cdcda05825e07b1c2043155c38b2d2f743577cfccf138fe924bc24dddbb",
+    "actbl.js": "5fed72edaad7326cce316660874f24de5945ab741be1f17d56223ed99cccdf0a",
+    "manual_alias_ac_csv": "2412c0553435a83675b6a3b93053a76641aaefb7c454164b913274c58d0ee120",
+    "manual_alias_inf_csv": "deea796322b0029481f32f303fc2912351f75ce00f067209f8adf65ba640e8f8",
+    "inf_pack_csv": "dc7e5c0fcb3ee41634ff51c6582d11a637d4125657d8352c8507ef117cca7062"
+  }
+}
